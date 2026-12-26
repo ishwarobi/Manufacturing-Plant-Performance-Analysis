@@ -25,7 +25,7 @@ The objective is to analyze production performance, monitor plant productivity, 
 - Data Visualization
 
 ## Dashboard Preview
-![Manufacturing Plant Dashboard](Dashboard_Screenshot.png)
+[![Manufacturing Plant Dashboard](Dashboard_Screenshot.png)](https://github.com/ishwarobi/Manufacturing-Plant-Performance-Analysis/tree/main/Dashboard_screenshots)
 
 ## Key Learnings
 - Data cleaning and analysis.
