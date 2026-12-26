@@ -1,0 +1,6 @@
+PlantKey,PlantCode,PlantName,State,Region
+1,PLT01,Chennai Plant,Tamil Nadu,South
+2,PLT02,Coimbatore Plant,Tamil Nadu,South
+3,PLT03,Pune Plant,Maharashtra,West
+4,PLT04,Ahmedabad Plant,Gujarat,West
+5,PLT05,Kolkata Plant,West Bengal,East

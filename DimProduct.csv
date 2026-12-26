@@ -1,0 +1,46 @@
+ProductKey,ProductCode,ProductName,ProductFamily,MaterialGrade,StandardCycleTimeMinutes,StandardCost
+1,PMP001,Pump Model 001,Gear Pump,Bronze,5,2207.59
+2,PMP002,Pump Model 002,Gear Pump,SS316,6,14058.14
+3,PMP003,Pump Model 003,Centrifugal Pump,SS316,8,16764.29
+4,PMP004,Pump Model 004,Booster Pump,CI,14,8481.21
+5,PMP005,Pump Model 005,Submersible Pump,Alloy Steel,11,11874.1
+6,PMP006,Pump Model 006,Submersible Pump,CI,29,3657.54
+7,PMP007,Pump Model 007,Submersible Pump,SS304,26,10214.73
+8,PMP008,Pump Model 008,Centrifugal Pump,CI,26,15203.51
+9,PMP009,Pump Model 009,Centrifugal Pump,CI,15,20824.88
+10,PMP010,Pump Model 010,Diaphragm Pump,Bronze,10,1289.68
+11,PMP011,Pump Model 011,Centrifugal Pump,SS316,18,13723.93
+12,PMP012,Pump Model 012,Gear Pump,Alloy Steel,27,9159.68
+13,PMP013,Pump Model 013,Centrifugal Pump,CI,20,24055.62
+14,PMP014,Pump Model 014,Submersible Pump,Alloy Steel,7,20376.83
+15,PMP015,Pump Model 015,Centrifugal Pump,CI,32,16988.11
+16,PMP016,Pump Model 016,Submersible Pump,SS304,25,8630.72
+17,PMP017,Pump Model 017,Gear Pump,CI,28,25597.09
+18,PMP018,Pump Model 018,Centrifugal Pump,Bronze,16,2408.7
+19,PMP019,Pump Model 019,Gear Pump,SS316,21,4133.73
+20,PMP020,Pump Model 020,Submersible Pump,SS304,4,11695.69
+21,PMP021,Pump Model 021,Gear Pump,CI,19,4534.93
+22,PMP022,Pump Model 022,Booster Pump,Alloy Steel,16,26831.94
+23,PMP023,Pump Model 023,Diaphragm Pump,SS304,13,22586.11
+24,PMP024,Pump Model 024,Centrifugal Pump,SS304,15,8140.74
+25,PMP025,Pump Model 025,Centrifugal Pump,CI,33,16973.25
+26,PMP026,Pump Model 026,Centrifugal Pump,SS304,5,27526.46
+27,PMP027,Pump Model 027,Gear Pump,Alloy Steel,26,24896.53
+28,PMP028,Pump Model 028,Centrifugal Pump,SS304,6,17301.4
+29,PMP029,Pump Model 029,Submersible Pump,Alloy Steel,13,25419.8
+30,PMP030,Pump Model 030,Gear Pump,CI,5,27710.16
+31,PMP031,Pump Model 031,Submersible Pump,SS316,33,21121.86
+32,PMP032,Pump Model 032,Diaphragm Pump,SS304,30,2941.64
+33,PMP033,Pump Model 033,Centrifugal Pump,SS316,26,11962.35
+34,PMP034,Pump Model 034,Centrifugal Pump,Alloy Steel,16,23653.73
+35,PMP035,Pump Model 035,Gear Pump,SS304,16,7379.25
+36,PMP036,Pump Model 036,Submersible Pump,Bronze,21,23461.22
+37,PMP037,Pump Model 037,Gear Pump,SS316,6,4425.08
+38,PMP038,Pump Model 038,Submersible Pump,SS304,30,2458.14
+39,PMP039,Pump Model 039,Centrifugal Pump,SS316,10,11493.63
+40,PMP040,Pump Model 040,Diaphragm Pump,SS304,17,2184.42
+41,PMP041,Pump Model 041,Diaphragm Pump,CI,23,26854.84
+42,PMP042,Pump Model 042,Gear Pump,SS316,32,23342.31
+43,PMP043,Pump Model 043,Centrifugal Pump,Bronze,33,22660.63
+44,PMP044,Pump Model 044,Gear Pump,Bronze,20,18078.05
+45,PMP045,Pump Model 045,Submersible Pump,Alloy Steel,32,6997.48

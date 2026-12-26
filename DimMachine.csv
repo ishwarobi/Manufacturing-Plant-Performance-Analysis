@@ -1,0 +1,61 @@
+MachineKey,MachineCode,MachineName,MachineType,WorkCenter,PlantKey,RatedCapacityUnitsPerHour,Status
+1,MC001,Machine 001,CNC Mill,WC-E,4,58,Active
+2,MC002,Machine 002,Packing,WC-B,5,46,Active
+3,MC003,Machine 003,Test Bench,WC-E,3,84,Active
+4,MC004,Machine 004,Assembly Station,WC-B,3,46,Active
+5,MC005,Machine 005,CNC Lathe,WC-A,4,82,Active
+6,MC006,Machine 006,CNC Lathe,WC-D,2,69,Active
+7,MC007,Machine 007,CNC Lathe,WC-D,2,89,Active
+8,MC008,Machine 008,Painting,WC-D,5,70,Active
+9,MC009,Machine 009,Test Bench,WC-E,1,31,Active
+10,MC010,Machine 010,Test Bench,WC-A,5,52,Active
+11,MC011,Machine 011,CNC Lathe,WC-E,4,38,Active
+12,MC012,Machine 012,Packing,WC-E,4,83,Active
+13,MC013,Machine 013,Grinding,WC-A,4,84,Active
+14,MC014,Machine 014,CNC Lathe,WC-A,4,25,Active
+15,MC015,Machine 015,CNC Lathe,WC-A,4,30,Active
+16,MC016,Machine 016,CNC Lathe,WC-A,3,87,Active
+17,MC017,Machine 017,CNC Mill,WC-D,2,73,Active
+18,MC018,Machine 018,Assembly Station,WC-C,4,84,Active
+19,MC019,Machine 019,Assembly Station,WC-C,1,17,Active
+20,MC020,Machine 020,CNC Mill,WC-A,1,34,Active
+21,MC021,Machine 021,Test Bench,WC-C,1,73,Active
+22,MC022,Machine 022,CNC Lathe,WC-C,1,50,Active
+23,MC023,Machine 023,CNC Mill,WC-A,3,33,Active
+24,MC024,Machine 024,CNC Mill,WC-C,1,81,Maintenance
+25,MC025,Machine 025,Assembly Station,WC-E,4,33,Active
+26,MC026,Machine 026,Grinding,WC-B,5,34,Active
+27,MC027,Machine 027,CNC Lathe,WC-B,1,85,Active
+28,MC028,Machine 028,Assembly Station,WC-A,3,66,Active
+29,MC029,Machine 029,Assembly Station,WC-D,3,47,Active
+30,MC030,Machine 030,CNC Lathe,WC-A,1,54,Active
+31,MC031,Machine 031,Test Bench,WC-D,5,53,Active
+32,MC032,Machine 032,CNC Lathe,WC-B,1,15,Active
+33,MC033,Machine 033,CNC Lathe,WC-A,3,25,Active
+34,MC034,Machine 034,Packing,WC-E,2,71,Active
+35,MC035,Machine 035,Packing,WC-C,4,64,Active
+36,MC036,Machine 036,Grinding,WC-D,3,37,Active
+37,MC037,Machine 037,CNC Mill,WC-C,1,45,Active
+38,MC038,Machine 038,CNC Lathe,WC-C,4,56,Active
+39,MC039,Machine 039,Test Bench,WC-A,1,21,Maintenance
+40,MC040,Machine 040,Assembly Station,WC-C,1,30,Active
+41,MC041,Machine 041,CNC Lathe,WC-E,2,74,Active
+42,MC042,Machine 042,Assembly Station,WC-C,4,16,Active
+43,MC043,Machine 043,CNC Lathe,WC-A,4,15,Active
+44,MC044,Machine 044,Painting,WC-E,2,62,Active
+45,MC045,Machine 045,CNC Mill,WC-B,3,26,Maintenance
+46,MC046,Machine 046,Test Bench,WC-C,1,83,Maintenance
+47,MC047,Machine 047,CNC Mill,WC-A,5,51,Active
+48,MC048,Machine 048,Assembly Station,WC-B,1,46,Active
+49,MC049,Machine 049,Assembly Station,WC-B,1,23,Active
+50,MC050,Machine 050,CNC Lathe,WC-D,3,33,Active
+51,MC051,Machine 051,Packing,WC-E,1,62,Active
+52,MC052,Machine 052,Grinding,WC-C,2,17,Active
+53,MC053,Machine 053,Packing,WC-A,2,34,Active
+54,MC054,Machine 054,Painting,WC-D,4,38,Active
+55,MC055,Machine 055,Assembly Station,WC-E,5,68,Active
+56,MC056,Machine 056,Painting,WC-D,1,47,Active
+57,MC057,Machine 057,CNC Lathe,WC-E,1,38,Active
+58,MC058,Machine 058,CNC Lathe,WC-E,3,89,Active
+59,MC059,Machine 059,CNC Lathe,WC-C,2,86,Maintenance
+60,MC060,Machine 060,CNC Mill,WC-E,5,50,Active
